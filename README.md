@@ -28,4 +28,4 @@ Verification commands are in the Appendix of the note (run them from `gemini/cod
 - Code and certificates (`gemini/`, `claude/`): MIT, see `LICENSE-CODE`.
 
 ## How to cite
-See `CITATION.cff`. DOI: to be added after the Zenodo release.
+See `CITATION.cff`. DOI (version 1.0): [10.5281/zenodo.24788016](https://doi.org/10.5281/zenodo.24788016); all versions: [10.5281/zenodo.24788015](https://doi.org/10.5281/zenodo.24788015).
