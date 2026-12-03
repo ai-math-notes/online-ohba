@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "On-Line Ohba's Conjecture for chi(G) <= 10 and Graphs with at Most Two Color Classes of Size at Least Three"
+version: "1.0"
+date-released: "2026-12-04"
+authors:
+  - family-names: "Iwama"
+    given-names: "Seiichi"
+license: CC-BY-4.0
+abstract: "Two results on On-Line Ohba's Conjecture (|V(G)| <= 2 chi(G) implies chi_P(G) = chi(G)). (1) A self-contained proof that every graph with |V(G)| <= 2k admitting a proper k-coloring with at most two color classes of size at least three is k-paintable (in particular K_{a,b,1*(k-2)} with a+b <= k+2). (2) The conjecture holds for all graphs with chi(G) <= 10: after structural reductions and the theorem of Kozik-Micek-Zhu (alpha <= 3), 13 core complete multipartite graphs remain, each settled by a closure certificate checked by two independently written C++17 verifiers. Certificates (54 JSON files with SHA-256 hashes), solver and verifiers are included. Mathematics and code produced and cross-checked by Gemini Neon (Google) and Claude Opus 5.5 (Anthropic); coordinated and released by the listed author; not checked by a human expert; not peer reviewed."
+keywords: ["On-Line Ohba's Conjecture", "paintability", "on-line list coloring", "computer-assisted proof"]
